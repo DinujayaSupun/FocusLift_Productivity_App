@@ -1,3 +1,64 @@
 <resources>
     <string name="app_name">FocusLift_Productivity_App_v1</string>
+    <string name="app_name_original">Focus Lift</string>
+    <string name="sign_in">Sign In</string>
+    <string name="email">Email</string>
+    <string name="password">Password</string>
+    <string name="register_text">Don’t have an account? <u><font color='#FF5722'>Register Now</font></u></string>
+
+    <!-- Sign In/Sign Up Screen -->
+    <string name="app_slogan">Stay disciplined and focused</string>
+    <string name="hint_email">Email</string>
+    <string name="hint_password">Password</string>
+    <string name="button_sign_in">Sign In</string>
+    <string name="prompt_no_account">Don\'t have an account?</string>
+    <string name="button_sign_up">Sign Up</string>
+    <string name="toast_empty_fields">Please enter email and password.</string>
+    <string name="toast_signing_in">Signing in...</string>
+    <string name="toast_signup_soon">Sign Up functionality coming soon!</string>
+
+    <!-- Home Screen -->
+    <string name="welcome_message">Hello, %s! What\'s your focus today?</string>
+    <string name="welcome_message_supun">Welcome back, Supun 👋</string>
+    <string name="today_s_focus">Today\'s Focus</string>
+    <string name="focus_quote">"The successful warrior is the average person with laser-like focus."</string>
+    <string name="focus_quote_author">- Bruce Lee</string>
+    <string name="how_are_you_feeling_today">How are you feeling today?</string>
+    <string name="start_focus_session">Start Focus Session</string>
+    <string name="sessions_today">25\nSessions Today</string>
+    <string name="focus_time">4h 20m\nFocus Time</string>
+    <string name="today_s_tip">Today\'s Tip</string>
+    <string name="tip_content">Cut distractions for 25 mins to maximize your focus and productivity.</string>
+    <string name="see_more_tips">See More Tips</string>
+
+    <string name="card_title_analysis">Analysis</string>
+    <string name="card_title_settings">Settings</string>
+    <string name="card_title_progress">Progress</string>
+    <string name="card_title_goals">Goals</string>
+
+    <!-- Bottom Navigation -->
+    <string name="nav_home">Home</string>
+    <string name="nav_progress">Progress</string>
+    <string name="nav_goals">Goals</string>
+    <string name="nav_schedule">Schedule</string>
+    <string name="nav_profile">Profile</string>
+
+    <!-- Placeholder Activity Titles -->
+    <string name="title_activity_tasks">Daily Tasks</string>
+    <string name="title_activity_goals">Goals</string>
+    <string name="title_activity_analysis">Analysis</string>
+    <string name="title_activity_settings">Settings</string>
+    <string name="title_activity_progress">Progress</string>
+    <string name="title_activity_schedule">Schedule</string>
+    <string name="title_activity_profile">Profile</string>
+
+    <!-- Placeholder Screen Content -->
+    <string name="content_tasks_screen">Daily Tasks Screen</string>
+    <string name="content_goals_screen">Goals Screen</string>
+    <string name="content_analysis_screen">Analysis Screen</string>
+    <string name="content_settings_screen">Settings Screen</string>
+    <string name="content_progress_screen">Progress Screen</string>
+    <string name="content_schedule_screen">Schedule Screen</string>
+    <string name="content_profile_screen">Profile Screen</string>
+
 </resources>

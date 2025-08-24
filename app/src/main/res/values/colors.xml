@@ -2,4 +2,24 @@
 <resources>
     <color name="black">#FF000000</color>
     <color name="white">#FFFFFFFF</color>
+    <color name="primary">#1E88E5</color>
+    <color name="secondary">#3A5A98</color>
+    <color name="accent">#FFB300</color>
+    <color name="background">#FFFFFF</color>
+    <color name="purple_200">#FFBB86FC</color>
+    <color name="purple_500">#FF6200EE</color>
+    <color name="purple_700">#FF3700B3</color>
+    <color name="teal_200">#FF03DAC5</color>
+    <color name="teal_700">#FF018786</color>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- Focus Lift Custom Colors -->
+    <color name="focus_blue">#3498DB</color>         <!-- Primary Color (60%) -->
+    <color name="background_neutral">#F0F2F5</color> <!-- Secondary Color (30%) -->
+    <color name="lift_orange">#E67E22</color>       <!-- Accent Color (10%) -->
+    <color name="success_green">#27AE60</color>     <!-- Complementary for Goals -->
+    <color name="text_dark">#2C3E50</color>         <!-- Main text -->
+    <color name="text_light">#7F8C8D</color>         <!-- Secondary text/hints -->
+    <color name="border_light">#E0E0E0</color>      <!-- Used for EditText border -->
 </resources>
